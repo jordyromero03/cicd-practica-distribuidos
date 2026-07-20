@@ -6,7 +6,7 @@ on:
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_NAME: jordyromerou/cicd-practica-sd
+  IMAGE_NAME: jordyromero03/cicd-practica-distribuidos
 
 jobs:
   build-test:
