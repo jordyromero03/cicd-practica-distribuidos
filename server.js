@@ -36,7 +36,6 @@ function createApp() {
 
   return app;
 }
-
 if (require.main === module) {
   const app = createApp();
   const PORT = process.env.PORT || 3000;
@@ -44,5 +43,6 @@ if (require.main === module) {
     console.log('Servidor escuchando en puerto ' + PORT + ' (version=' + APP_VERSION + ', color=' + APP_COLOR + ')');
   });
 }
-
 module.exports = { createApp };
+
+//modificaciones para test
