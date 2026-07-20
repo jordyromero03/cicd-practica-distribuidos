@@ -8,7 +8,6 @@ function startServer(app) {
     const server = app.listen(0, () => resolve(server));
   });
 }
-
 function get(server, path) {
   const { port } = server.address();
   return new Promise((resolve, reject) => {
@@ -19,7 +18,6 @@ function get(server, path) {
     }).on('error', reject);
   });
 }
-
 test('GET /health responde 200 y status ok', async () => {
   const app = createApp();
   const server = await startServer(app);
@@ -28,7 +26,6 @@ test('GET /health responde 200 y status ok', async () => {
   assert.strictEqual(JSON.parse(res.body).status, 'ok');
   server.close();
 });
-
 test('GET /version responde con version y color', async () => {
   const app = createApp();
   const server = await startServer(app);
